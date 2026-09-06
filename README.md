@@ -1,4 +1,4 @@
-# 🏷 Github Profile Tracker
+# 🏷 GitHub Profile Tracker
 
 > An interactive web application that allow developer to search , explore, and analyze the public profile, statistics, and achievements of any developer on GitHub in real time.
 
@@ -13,7 +13,7 @@ Navigating the native GitHub interface to quickly evaluate a developer's overall
 ## 🎯 Project Goals
 
 - Enable users to **dynamically search for any GitHub account** using their username.
-- Extract and visually structure essential public data (repository list, followers, following ,username and link for the developer repository and github profile).
+- Extract and visually structure essential public data (repository list, followers, following, username, and link for the developer repository and GitHub profile)
 - Provide a smooth, fast exploration for developer community without heavy framework.
 
 ---
@@ -24,7 +24,7 @@ Navigating the native GitHub interface to quickly evaluate a developer's overall
 
 - **HTML5 :** For semantic page structuring and the search form interface.
 - **CSS3 :** For a modern and clean htlm design
-- **Javascript :** For capturing search events, DOM manipulation, and handling API requests.
+- **JavaScript :** For capturing search events, DOM manipulation, and handling API requests.
 
 **Third-party Tool :**
 
